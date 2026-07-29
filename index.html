@@ -1,226 +1,418 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Chelsea Lundy | Software Engineer</title>
+    <title>Chelsea Lundy | Software Engineer & CS Student</title>
+    <!-- Primary Portfolio Stylesheet -->
     <link rel="stylesheet" href="sparkles.css" />
   </head>
 
   <body>
+    <!-- HEADER SECTION: Profile header, avatar, and headline -->
     <header>
       <section class="infomain">
         <div class="info">
           <div class="Image1">
-            <img src="me.jpg" alt="Chelsea Lundy" height="200" width="200" />
+            <img src="me.jpg" alt="Chelsea Lundy" height="180" width="180" />
           </div>
           <div class="header-text">
             <h1>Chelsea Lundy</h1>
-            <p class="title">Software Engineer | Frontend Developer</p>
+            <p class="title">Full-Stack Software Engineer | CS Student</p>
+            <p class="subtitle">Mobile, AL Area | (228) 990-8998</p>
           </div>
         </div>
       </section>
     </header>
 
+    <!-- CONTACT BAR: PDF Print trigger and active developer profile links -->
     <section class="contact">
       <button onclick="window.print()" class="print-button">
-        Download PDF Version
+        📄 Download PDF Version
       </button>
-      <div><strong>Phone:</strong> (228) 990-8998</div>
-      <div class="mobile"><strong>Location:</strong> Mobile, AL</div>
       <div class="email">
         <strong>Email:</strong>
         <a href="mailto:roetemeteor2@gmail.com">roetemeteor2@gmail.com</a>
       </div>
       <div class="git">
         <strong>GitHub:</strong>
-        <a href="https://github.com/Clundy90/">github.com/Clundy90</a>
+        <a
+          href="https://github.com/Clundy90/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >github.com/Clundy90</a
+        >
+      </div>
+      <div class="linkedin">
+        <strong>LinkedIn:</strong>
+        <a
+          href="https://www.linkedin.com/in/Clundy90"
+          target="_blank"
+          rel="noopener noreferrer"
+          >linkedin.com/in/Clundy90</a
+        >
       </div>
     </section>
 
+    <!-- PROFESSIONAL SUMMARY SECTION -->
+    <section class="summary">
+      <p>
+        Software Engineer and Computer Science undergraduate combining strong
+        mathematical logic with 10 years of physical inventory logistics
+        experience. Specialized in building state-driven React/TypeScript web
+        applications, 3D browser environments, and multi-tier Python/Node.js
+        backends. Experienced in API integrations, full-stack database
+        persistence with MongoDB, test-driven development (TDD), and leveraging
+        AI tools to accelerate development workflows. Seeking a software
+        engineering position or technical internship.
+      </p>
+    </section>
+
     <main>
-      <section class="experience">
-        <h2>Technical Training</h2>
+      <!-- EDUCATION & CERTIFICATIONS SECTION -->
+      <section class="education">
+        <h2>Education & Certifications</h2>
+
         <div class="job">
-          <h3>Software Engineering Certificate</h3>
-          <p><strong>Springboard</strong> | 2025 - 2026</p>
+          <div class="job-header">
+            <h3>Bachelor of Science in Computer Science</h3>
+            <span class="date-badge">May 2026 – Present</span>
+          </div>
+          <p class="institution">
+            <strong>Southern New Hampshire University</strong>
+          </p>
           <ul>
             <li>
-              <strong>Frontend Development</strong>, creating interactive web
-              applications with a focus on user experience and clean code.
+              Focusing on Data Structures, Algorithms, Python Software
+              Development, Object-Oriented Design, and Systems Engineering
+              principles.
             </li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <h3>Software Engineering Certificate</h3>
+            <span class="date-badge">Completed March 2026</span>
+          </div>
+          <p class="institution"><strong>Springboard</strong></p>
+          <ul>
             <li>
-              <strong>Asynchronous JavaScript</strong> (Promises, Async/Await)
-              to integrate RESTful API data (GET requests) into dynamic user
-              interfaces.
+              Completed 800+ hours of intensive full-stack engineering
+              curriculum, weekly 1:1 code reviews with senior industry mentors,
+              and full-stack capstone deployments.
             </li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <h3>Coursework in Accounting & Business Analytics</h3>
+            <span class="date-badge">Prior Coursework</span>
+          </div>
+          <p class="institution">
+            <strong>University of South Alabama</strong>
+          </p>
+          <ul>
             <li>
-              <strong>DOM Manipulation</strong> to translate complex logic into
-              visual elements that respond instantly to user interaction.
+              Completed foundational studies in Financial Accounting, Managerial
+              Accounting, Business Statistics, and Advanced Mathematics.
             </li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <h3>Associate of Arts</h3>
+            <span class="date-badge">Graduated 2010</span>
+          </div>
+          <p class="institution">
+            <strong>Mississippi Gulf Coast Community College</strong>
+          </p>
+          <ul>
             <li>
-              <strong>Chrome DevTools</strong> for real-time debugging,
-              performance profiling, and CSS troubleshooting to ensure a
-              polished final product.
+              Completed general education prerequisites in liberal arts and
+              sciences, developing strong technical writing, logical analysis,
+              and research skills.
             </li>
           </ul>
         </div>
       </section>
 
+      <!-- TECHNICAL PROJECTS SECTION -->
       <section class="projects">
-        <h2>Key Projects & Investigations</h2>
+        <h2>Key Full-Stack & Frontend Projects</h2>
 
+        <!-- PROJECT 1: Imagination Engine Full-Stack Capstone -->
         <div class="project-item">
-          <h3>Forensic Web Analysis: Scam Decoder</h3>
-          <p><em>Chrome DevTools, Browser Emulation, Network Inspection</em></p>
+          <div class="project-title-row">
+            <h3>Imagination Engine (Full-Stack Capstone)</h3>
+            <span class="tech-pill"
+              >Python, Express, MongoDB, D&D API, AI API, TypeScript</span
+            >
+          </div>
           <ul>
             <li>
-              Investigated a suspicious job offer by running the source code
-              through a <strong>Secure Emulator</strong> to isolate malicious
-              scripts.
+              Engineered a full-stack procedural content generator that fetches
+              official game rules from the D&D 5e REST API while using AI APIs
+              for dynamic lore generation.
             </li>
             <li>
-              <strong>Inspected the DOM</strong> and analyzed
-              <strong>Network Requests</strong> to pull back the hood on the
-              operation, deconstructing the logic used to mislead users.
+              Designed a multi-tier pipeline where Python scripts process biome
+              data, communicate directly with Express routes, and save
+              persistent inventories into MongoDB.
             </li>
             <li>
-              Demonstrated advanced <strong>Technical Curiosity</strong> and
-              <strong>Security Awareness</strong>, proving the ability to
-              diagnose and audit unfamiliar codebases.
+              Mastered cross-runtime system design by connecting Python
+              microservices to Express controllers and managing structured
+              MongoDB document stores.
             </li>
           </ul>
         </div>
 
+        <!-- PROJECT 2: World Generator -->
         <div class="project-item">
-          <h3>Caesar Cipher Tool</h3>
-          <p><em>JavaScript, Algorithmic Logic, Big O</em></p>
+          <div class="project-title-row">
+            <h3>World Generator</h3>
+            <span class="tech-pill">React, Vite, TypeScript, Tailwind CSS</span>
+          </div>
+          <p class="link-line">
+            <strong>Live URL:</strong>
+            <a
+              href="https://worldgenerator.netlify.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >https://worldgenerator.netlify.app/</a
+            >
+          </p>
           <ul>
             <li>
-              Engineered a cryptographic tool that encrypts and decrypts text
-              using a <strong>Shift Cipher Algorithm</strong>.
+              Built an algorithmic procedural map tool that renders biomes and
+              geographical terrain based on customizable input parameters.
             </li>
             <li>
-              Implemented <strong>String Manipulation</strong> and
-              <strong>Mathematical Logic</strong> to ensure the code handles
-              edge cases like character wrapping and symbols.
-            </li>
-            <li>
-              Maintained an <strong>O(n) Time Complexity</strong>, ensuring the
-              encryption process remains performant regardless of input size.
+              Designed an intuitive web interface using Tailwind CSS to visually
+              display generated world maps instantly without lag.
             </li>
           </ul>
         </div>
 
+        <!-- PROJECT 3: Imagination Engine Homebrew Tool -->
         <div class="project-item">
-          <h3>Giphy Party 2.0 (React Migration)</h3>
-          <p><em>React, Vite, Giphy API, CSS Grid</em></p>
+          <div class="project-title-row">
+            <h3>Imagination Engine Homebrew Tool</h3>
+            <span class="tech-pill"
+              >React, TypeScript, Custom CSS, Local Storage</span
+            >
+          </div>
+          <p class="link-line">
+            <strong>Live URL:</strong>
+            <a
+              href="https://imaginationhomebrew.netlify.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >https://imaginationhomebrew.netlify.app/</a
+            >
+          </p>
           <ul>
             <li>
-              Migrated a Vanilla JS application to <strong>React</strong>,
-              implementing <strong>State-Driven UI</strong> logic to replace
-              manual element updates.
+              Developed a tabletop RPG utility featuring dynamic form building,
+              dice rolling, monster lookup, and custom random tables.
             </li>
             <li>
-              Utilized <strong>React Hooks</strong> to manage search history and
-              improve code modularity.
+              Structured state management with React hooks to parse, update, and
+              store custom community-contributed JSON files in Local Storage.
             </li>
           </ul>
         </div>
 
+        <!-- PROJECT 4: 3D Axolotl Aquarium -->
         <div class="project-item">
-          <h3>Giphy Party (Original)</h3>
-          <p><em>Vanilla Javascript, Axios, DOM Manipulation</em></p>
+          <div class="project-title-row">
+            <h3>3D Axolotl Aquarium Simulation</h3>
+            <span class="tech-pill"
+              >React Three Fiber, React, TypeScript, Astro, Custom CSS</span
+            >
+          </div>
+          <p class="link-line">
+            <strong>Live URL:</strong>
+            <a
+              href="https://axolotlaquarium.netlify.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >https://axolotlaquarium.netlify.app/</a
+            >
+          </p>
           <ul>
             <li>
-              Built the initial search engine using
-              <strong>Direct DOM Manipulation</strong> to create and append
-              elements based on <strong>API Responses</strong>.
+              Programmed an interactive 3D browser simulation featuring
+              customized 3D model assets, substrate rendering, and lighting
+              effects.
             </li>
             <li>
-              Managed <strong>Event Listeners</strong> and
-              <strong>Asynchronous Requests</strong> to provide a seamless
-              search experience without page refreshes.
+              Optimized WebGL rendering performance and state updates using
+              strict, type-safe TypeScript interfaces and modular React
+              components.
+            </li>
+          </ul>
+        </div>
+
+        <!-- PROJECT 5: Text-Based Archaeological Python Game -->
+        <div class="project-item">
+          <div class="project-title-row">
+            <h3>Archaeological Tomb Expedition (Text-Based Python Game)</h3>
+            <span class="tech-pill"
+              >Python, Data Structures (Lists & Dictionaries), Control
+              Flow</span
+            >
+          </div>
+          <ul>
+            <li>
+              Researched Egyptian tomb layouts to design an atmospheric,
+              text-driven archaeological exploration game written in pure
+              Python.
+            </li>
+            <li>
+              Engineered room navigation and real-time player inventory tracking
+              using structured Python dictionaries and lists.
+            </li>
+            <li>
+              Implemented strict win/loss evaluation logic requiring players to
+              collect every scattered relic before entering the final chamber to
+              avoid defeat.
+            </li>
+          </ul>
+        </div>
+
+        <!-- PROJECT 6: Giphy Party (Springboard Vanilla JS App) -->
+        <div class="project-item">
+          <div class="project-title-row">
+            <h3>Giphy Party</h3>
+            <span class="tech-pill"
+              >Vanilla JavaScript, Axios, REST APIs, DOM Manipulation, CSS
+              Grid</span
+            >
+          </div>
+          <p class="link-line">
+            <strong>Live URL:</strong>
+            <a
+              href="https://giphyparty.netlify.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >https://giphyparty.netlify.app/</a
+            >
+          </p>
+          <ul>
+            <li>
+              Built an interactive GIF search application using asynchronous
+              JavaScript, Axios, and the Giphy REST API.
+            </li>
+            <li>
+              Managed event handlers and direct DOM manipulation to fetch,
+              render, and clear dynamic media elements seamlessly without
+              reloading the page.
+            </li>
+          </ul>
+        </div>
+
+        <!-- PROJECT 7: Job Scam Forensic Web Analysis -->
+        <div class="project-item">
+          <div class="project-title-row">
+            <h3>Job Scam Forensic Web Analysis</h3>
+            <span class="tech-pill"
+              >Chrome DevTools, Network Inspection, Sandbox Emulation</span
+            >
+          </div>
+          <ul>
+            <li>
+              Conducted a security inspection of fraudulent recruitment scripts
+              by running untrusted source code inside an isolated sandbox
+              environment.
+            </li>
+            <li>
+              Analyzed network request headers, hidden DOM alterations, and
+              background tracking mechanisms to document scam behaviors
+              effectively.
             </li>
           </ul>
         </div>
       </section>
 
+      <!-- PROFESSIONAL WORK EXPERIENCE SECTION -->
       <section class="work">
         <h2>Professional Experience</h2>
         <div class="job">
-          <h3>Overnight Stocking & Cold Chain Management</h3>
-          <p><strong>Walmart 1260</strong> | 2015 - Present</p>
+          <div class="job-header">
+            <h3>Overnight Coldchain Associate</h3>
+            <span class="date-badge">2015 – Present</span>
+          </div>
+          <p class="institution"><strong>Walmart</strong></p>
           <ul>
             <li>
-              Maintain high-efficiency inventory standards through
-              <strong>FIFO (First In, First Out)</strong> logic, a foundational
-              principle for <strong>Queue-based data structures</strong> in
-              computer science.
+              Operate "vizpicking" scanning technology and inventory systems to
+              maintain complete data accuracy between physical stock and digital
+              records.
             </li>
             <li>
-              Demonstrate disciplined time management and attention to detail in
-              high-pressure logistics, directly translating to the rigor
-              required for <strong>system debugging</strong>.
+              Apply First-In, First-Out (FIFO) queue principles across logistics
+              pipelines to streamline operations and reduce physical warehouse
+              bottlenecks.
+            </li>
+            <li>
+              Follow time-critical Cold Chain safety protocols to maintain
+              regulatory compliance and high-quality standard assurance under
+              tight shift schedules.
             </li>
           </ul>
         </div>
       </section>
 
-      <section class="education">
-        <h2>Education</h2>
-        <ul>
-          <li>
-            <strong>Software Engineering Certification</strong> - Springboard
-          </li>
-          <li>
-            <strong>University of South Alabama</strong> - Accounting Major
-          </li>
-          <li>
-            <strong>Associate of Arts</strong> - Mississippi Gulf Coast
-            Community College
-          </li>
-        </ul>
-      </section>
-
+      <!-- SKILLS GRID SECTION -->
       <section class="skillsandtech-sec">
-        <h2>Skills & Technologies</h2>
+        <h2>Skills & Technical Stack</h2>
         <div class="skills-grid">
           <div class="skill-category">
-            <h3>Web Development</h3>
+            <h3>Frontend Development</h3>
             <ul>
-              <li>JavaScript & React</li>
-              <li>HTML & CSS (Grid/Flexbox)</li>
-              <li>Asynchronous Programming</li>
-              <li>Algorithm Logic (Caesar Cipher)</li>
+              <li>JavaScript (ES6+) & TypeScript</li>
+              <li>React & React Three Fiber</li>
+              <li>Astro & Vite Build Tools</li>
+              <li>HTML5, CSS3, & Tailwind CSS</li>
+              <li>Responsive Web UI Layouts</li>
             </ul>
           </div>
 
           <div class="skill-category">
-            <h3>Forensics & Tools</h3>
+            <h3>Backend & Database</h3>
             <ul>
-              <li>Chrome DevTools (Inspection)</li>
-              <li>Browser Emulation & Debugging</li>
-              <li>Git / GitHub (Version Control)</li>
-              <li>Vite & NPM</li>
+              <li>Python (Scripting & Game Logic)</li>
+              <li>Node.js & Express Architecture</li>
+              <li>MongoDB Document Databases</li>
+              <li>RESTful API Integration & Axios</li>
+              <li>Asynchronous JavaScript Code</li>
             </ul>
           </div>
 
           <div class="skill-category">
-            <h3>Business & Logic</h3>
+            <h3>Tooling & AI Workflows</h3>
             <ul>
-              <li>Big O Notation</li>
-              <li>Microsoft Excel & Word</li>
-              <li>FIFO / Logistics Management</li>
-              <li>Accounting Principles</li>
+              <li>Vitest & Jest Testing (TDD)</li>
+              <li>AI Workflow Acceleration (LLMs)</li>
+              <li>Git & GitHub Version Control</li>
+              <li>Netlify Continuous Deployment</li>
+              <li>Chrome DevTools Security Audits</li>
             </ul>
           </div>
         </div>
       </section>
     </main>
 
+    <!-- FOOTER SECTION -->
     <footer>
-      <p>&copy; 2026 Chelsea Lundy. Built with HTML & CSS.</p>
+      <p>
+        &copy; 2026 Chelsea Lundy. Designed for web accessibility and standard
+        compliance.
+      </p>
     </footer>
   </body>
 </html>
